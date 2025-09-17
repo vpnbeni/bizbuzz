@@ -1,3 +1,7 @@
-const Database = require('better-sqlite3');
-const db = new Database('./bizzbuzz.db');
+const sqlite3 = require("sqlite3").verbose();
+const path = require("path");
+
+const dbPath = path.join(__dirname, "../bizzbuzz.db");
+const db = new sqlite3.Database(dbPath);
+
 module.exports = db;
